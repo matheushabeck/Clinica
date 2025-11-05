@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Especialidades — Clínica</title>
+  <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body class="view-especialidades">
+  <div id="menu-placeholder"></div>
+  <main class="main-content">
+    <h2>Especialidades</h2>
+    <div class="tabs">
+      <div class="tab active" data-tab="criar">Criar</div>
+      <div class="tab" data-tab="listar">Listar</div>
+    </div>
+
+    <section id="criar" class="tab-content">
+      <form id="form-especialidade">
+        <div class="form-row"><input name="nome" placeholder="Nome da Especialidade"></div>
+        <div class="form-row"><input name="descricao" placeholder="Descrição"></div>
+        <div class="form-row"><input name="area" placeholder="Área"></div>
+        <button type="submit" class="btn btn-primary">Salvar</button>
+      </form>
+    </section>
+
+    <section id="listar" class="tab-content" style="display:none">
+      <table class="table">
+        <thead><tr><th>ID</th><th>Nome</th><th>Descrição</th><th>Área</th><th>Ações</th></tr></thead>
+        <tbody id="especialidades-tbody"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="src/js/menu.js"></script>
+  <script src="src/js/script.js"></script>
+  <script>
+    document.querySelectorAll('.tab').forEach(tab=>{
+      tab.addEventListener('click', ()=>{
+        document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+        tab.classList.add('active');
+        const target = tab.dataset.tab;
+        document.querySelectorAll('.tab-content').forEach(c=>c.style.display='none');
+        document.getElementById(target).style.display='block';
+      })
+    });
+
+    document.getElementById('form-especialidade').addEventListener('submit', e=>{
+      e.preventDefault();
+      const f = new FormData(e.target);
+      const obj = Object.fromEntries(f.entries());
+      adicionarEspecialidade(obj);
+      e.target.reset();
+      alert('Especialidade adicionada!');
+    });
+  </script>
+</body>
+</html>

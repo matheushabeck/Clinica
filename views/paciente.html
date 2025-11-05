@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pacientes — Clínica</title>
+<link rel="stylesheet" href="src/css/style.css">
+</head>
+<body class="view-pacientes">
+<div id="menu-placeholder"></div>
+<main class="main-content">
+<h2>Pacientes</h2>
+<div class="tabs">
+<div class="tab active" data-tab="criar">Criar</div>
+<div class="tab" data-tab="listar">Listar</div>
+</div>
+
+
+<section id="criar" class="tab-content">
+<form id="form-paciente">
+<div class="form-row"><input required name="nome" placeholder="Nome"></div>
+<div class="form-row"><input required name="cpf" placeholder="CPF"></div>
+<div class="form-row"><input name="idade" type="number" placeholder="Idade"></div>
+<div class="form-row"><input name="telefone" placeholder="Telefone"></div>
+<button type="submit" class="btn btn-primary">Salvar</button>
+</form>
+</section>
+
+
+<section id="listar" class="tab-content" style="display:none">
+<table class="table">
+<thead><tr><th>ID</th><th>Nome</th><th>CPF</th><th>Idade</th><th>Telefone</th><th>Ações</th></tr></thead>
+<tbody id="pacientes-tbody"></tbody>
+</table>
+</section>
+</main>
+
+
+<script src="src/js/menu.js"></script>
+<script src="src/js/script.js"></script>
+<script>
+
+document.querySelectorAll('.tab').forEach(tab=>{
+tab.addEventListener('click', ()=>{
+document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+tab.classList.add('active');
+const target = tab.dataset.tab;
+document.querySelectorAll('.tab-content').forEach(c=>c.style.display='none');
+document.getElementById(target).style.display='block';
+})
+});
+
+const form = document.getElementById('form-paciente');
+form.addEventListener('submit', e=>{
+e.preventDefault();
+const f = new FormData(form); const obj = Object.fromEntries(f.entries());
+adicionarPaciente(obj); form.reset(); alert('Paciente adicionado');
+});
+</script>
+</body>
+</html>

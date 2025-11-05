@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Consultas — Clínica</title>
+  <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body class="view-consultas">
+  <div id="menu-placeholder"></div>
+  <main class="main-content">
+    <h2>Consultas</h2>
+    <div class="tabs">
+      <div class="tab active" data-tab="criar">Criar</div>
+      <div class="tab" data-tab="listar">Listar</div>
+    </div>
+
+    <section id="criar" class="tab-content">
+      <form id="form-consulta">
+        <div class="form-row"><input name="paciente" placeholder="Nome do Paciente"></div>
+        <div class="form-row"><input name="medico" placeholder="Nome do Médico"></div>
+        <div class="form-row"><input type="date" name="data"></div>
+        <div class="form-row"><input type="time" name="hora"></div>
+        <button type="submit" class="btn btn-primary">Salvar</button>
+      </form>
+    </section>
+
+    <section id="listar" class="tab-content" style="display:none">
+      <table class="table">
+        <thead><tr><th>ID</th><th>Paciente</th><th>Médico</th><th>Data</th><th>Hora</th><th>Ações</th></tr></thead>
+        <tbody id="consultas-tbody"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="src/js/menu.js"></script>
+  <script src="src/js/script.js"></script>
+  <script>
+    document.querySelectorAll('.tab').forEach(tab=>{
+      tab.addEventListener('click', ()=>{
+        document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+        tab.classList.add('active');
+        const target = tab.dataset.tab;
+        document.querySelectorAll('.tab-content').forEach(c=>c.style.display='none');
+        document.getElementById(target).style.display='block';
+      })
+    });
+
+    document.getElementById('form-consulta').addEventListener('submit', e=>{
+      e.preventDefault();
+      const f = new FormData(e.target);
+      const obj = Object.fromEntries(f.entries());
+      adicionarConsulta(obj);
+      e.target.reset();
+      alert('Consulta adicionada!');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Contato — Clínica Vida Saudável</title>
+    <link rel="stylesheet" href="../src/css/style.css">
+</head>
+<body class="view-contato">
+    <div id="menu-placeholder"></div>
+    <main class="main-content">
+        <h2>Fale Conosco</h2>
+
+        <section id="contact-info">
+            <h3>Informações de Contato</h3>
+            <p><strong>Telefone:</strong> (47) 90000-0000</p>
+            <p><strong>Email:</strong> clinicavidasaludavel@contato.com</p>
+            <p><strong>Endereço:</strong> Rua da Paz, 123 - Blumenau - SC</p>
+            <p><strong>Horário de Atendimento:</strong> Segunda a Sexta, das 8h às 18h</p>
+        </section>
+
+        <section id="contact-form">
+            <h3>Envie-nos uma Mensagem</h3>
+            <form action="#" method="POST" class="form-contato">
+                <div class="form-row">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required placeholder="Seu nome completo">
+                </div>
+                <div class="form-row">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="seu.email@exemplo.com">
+                </div>
+                <div class="form-row">
+                    <label for="assunto">Assunto:</label>
+                    <input type="text" id="assunto" name="assunto" placeholder="Assunto da mensagem">
+                </div>
+                <div class="form-row">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" required placeholder="Sua mensagem"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="../src/js/menu.js"></script>
+    <script src="../src/js/script.js"></script>
+</body>
+</html>

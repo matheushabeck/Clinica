@@ -1,0 +1,12 @@
+[
+{ "id": 1, "nome": "Maria Santos", "cpf": "123.456.789-00", "idade": 29, "endereco": "Rua A, 123", "telefone": "(81) 99999-0000" },
+{ "id": 2, "nome": "João Pereira", "cpf": "222.333.444-55", "idade": 40, "endereco": "Rua B, 45", "telefone": "(81) 98888-1111" },
+{ "id": 3, "nome": "Ana Costa", "cpf": "333.444.555-66", "idade": 35, "endereco": "Av. C, 99", "telefone": "(81) 97777-2222" },
+{ "id": 4, "nome": "Carlos Silva", "cpf": "444.555.666-77", "idade": 50, "endereco": "Rua D, 200", "telefone": "(81) 96666-3333" },
+{ "id": 5, "nome": "Mariana Rocha", "cpf": "555.666.777-88", "idade": 27, "endereco": "Rua E, 12", "telefone": "(81) 95555-4444" },
+{ "id": 6, "nome": "Pedro Alves", "cpf": "666.777.888-99", "idade": 60, "endereco": "Av. F, 5", "telefone": "(81) 94444-5555" },
+{ "id": 7, "nome": "Beatriz Lima", "cpf": "777.888.999-00", "idade": 22, "endereco": "Rua G, 8", "telefone": "(81) 93333-6666" },
+{ "id": 8, "nome": "Lucas Matos", "cpf": "888.999.000-11", "idade": 31, "endereco": "Rua H, 70", "telefone": "(81) 92222-7777" },
+{ "id": 9, "nome": "Paula Fernandes", "cpf": "999.000.111-22", "idade": 45, "endereco": "Av. I, 11", "telefone": "(81) 91111-8888" },
+{ "id": 10, "nome": "Rafael Gomes", "cpf": "000.111.222-33", "idade": 38, "endereco": "Rua J, 33", "telefone": "(81) 90000-9999" }
+]

@@ -1,0 +1,12 @@
+[
+  { "id": 1, "nome": "Cardiologia", "descricao": "Tratamento de doenças do coração e vasos.", "area": "Clínica Geral" },
+  { "id": 2, "nome": "Pediatria", "descricao": "Cuidado com crianças e adolescentes.", "area": "Infantil" },
+  { "id": 3, "nome": "Ortopedia", "descricao": "Tratamento de ossos, músculos e articulações.", "area": "Traumatologia" },
+  { "id": 4, "nome": "Dermatologia", "descricao": "Tratamento de doenças da pele.", "area": "Estética e Saúde" },
+  { "id": 5, "nome": "Ginecologia", "descricao": "Saúde do sistema reprodutor feminino.", "area": "Saúde da Mulher" },
+  { "id": 6, "nome": "Neurologia", "descricao": "Transtornos do sistema nervoso.", "area": "Clínica Especializada" },
+  { "id": 7, "nome": "Oftalmologia", "descricao": "Cuidado com os olhos e visão.", "area": "Saúde Visual" },
+  { "id": 8, "nome": "Psiquiatria", "descricao": "Transtornos mentais e emocionais.", "area": "Saúde Mental" },
+  { "id": 9, "nome": "Endocrinologia", "descricao": "Distúrbios hormonais e metabólicos.", "area": "Hormonal" },
+  { "id": 10, "nome": "Gastroenterologia", "descricao": "Doenças do sistema digestivo.", "area": "Clínica Interna" }
+]
